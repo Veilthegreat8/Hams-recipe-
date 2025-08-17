@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hams Recipe - Filipino Food Recipes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f8f8f8;
+    }
+    header {
+      background: #b22222;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      margin: 0;
+    }
+    nav {
+      background: #f4cccc;
+      display: flex;
+      justify-content: center;
+      padding: 10px 0;
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+    .search-box {
+      margin-left: auto;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      padding: 20px;
+    }
+    .recipe {
+      display: flex;
+      background: white;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .recipe img {
+      width: 250px;
+      height: auto;
+    }
+    .recipe-content {
+      padding: 15px;
+    }
+    .recipe-content h2 {
+      margin-top: 0;
+      color: #b22222;
+    }
+    .video {
+      margin-top: 10px;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 20px;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+    footer a {
+      color: #f4cccc;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🍴 Hams Recipe</h1>
+    <input type="text" placeholder="Search recipe..." class="search-box">
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Recipes</a>
+    <a href="#">Tutorials</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <div class="container">
+    <div class="recipe">
+      <img src="https://www.kawalingpinoy.com/wp-content/uploads/2013/07/chicken-adobo-7.jpg" alt="Chicken Adobo">
+      <div class="recipe-content">
+        <h2>Chicken Adobo</h2>
+        <p>A classic Filipino dish made with chicken braised in soy sauce, vinegar, garlic, and spices.</p>
+        <div class="video">
+          <iframe width="300" height="180" src="https://www.youtube.com/embed/6np4s8rSZ7E" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="recipe">
+      <img src="https://www.kawalingpinoy.com/wp-content/uploads/2013/11/pork-sinigang-4.jpg" alt="Sinigang na Baboy">
+      <div class="recipe-content">
+        <h2>Sinigang na Baboy</h2>
+        <p>A sour Filipino soup made with pork, tamarind, and assorted vegetables. Perfect comfort food!</p>
+        <div class="video">
+          <iframe width="300" height="180" src="https://www.youtube.com/embed/BQG3i2pJjv0" frameborder="0" allowfullscreen></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Hams Recipe | Filipino Food & Video Tutorials</p>
+    <p>📧 Email: <a href="mailto:Hams.unbelievable4@gmail.com">Hams.unbelievable4@gmail.com</a></p>
+    <p>📞 Contact: +63 9616241673</p>
+  </footer>
+</body>
+</html>
